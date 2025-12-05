@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>团队任务看板</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="kanban-header">
+        <h1>Team Kanban Board</h1>
+    </header>
+    <div class="kanban-container">
+        <div class="kanban-column" data-status="todo">
+            <h2>待办</h2>
+            <div class="task-list"></div>
+        </div>
+        <div class="kanban-column" data-status="in-progress">
+            <h2>进行中</h2>
+            <div class="task-list"></div>
+        </div>
+        <div class="kanban-column" data-status="done">
+            <h2>已完成</h2>
+            <div class="task-list"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
+<div class="task-creator">
+    <input type="text" id="task-input" placeholder="输入任务名称..." maxlength="50">
+    <button id="add-task-btn">添加到待办</button>
+</div>
